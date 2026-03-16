@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Wem Cosmetique</title>
+
+<style>
+
+body{
+font-family: Arial, sans-serif;
+margin:0;
+padding:0;
+
+/* on supprime flex */
+min-height:100vh;
+
+/* Background diamant */
+background: linear-gradient(
+135deg,
+#0f2027,
+#203a43,
+#2c5364,
+#89f7fe,
+#ffffff
+);
+
+color:white;
+}
+.container{
+text-align:center;
+width:90%;
+max-width:400px;
+margin:0 auto;
+margin-top:200px; /* descend le bloc */
+position:absolute;
+top:220px;          /* position fixe sous la couverture */
+left:50%;
+transform:translateX(-50%);
+
+
+}
+
+
+.profile{
+position:absolute;
+bottom:-90px;   /* moitié de la hauteur de la photo */
+
+left:50%;
+transform:translateX(-50%);
+
+width:180px;
+height:180px;
+border-radius:50%;
+border:6px solid #C18A01;
+background:white;
+
+object-fit:contain;
+padding:5px;
+
+box-shadow:0 8px 20px rgba(0,0,0,0.3);
+}
+
+
+
+
+.description{
+opacity:0.8;
+margin-bottom:25px;
+
+}
+
+.link{
+display:flex;
+align-items:center;
+width:100%;
+background:white;
+color:#333;
+text-decoration:none;
+padding:10px;
+margin:10px 0;
+border-radius:40px;
+font-weight:bold;
+transition:0.3s;
+}
+
+.link:hover{
+transform:scale(1.03);
+background:#ffd700;
+}
+
+/* cercle image */
+
+.icon{
+width:50px;
+height:50px;
+border-radius:50%;
+overflow:hidden;
+margin-right:15px;
+flex-shrink:0;
+}
+
+.icon img{
+width:100%;
+height:100%;
+object-fit:cover;
+}
+footer{
+margin-top:10px;
+font-size:12px;
+opacity:0.7;
+}
+
+
+/* image de couverture */
+
+.header{
+position:relative;
+width:100%;
+}
+
+/* couverture */
+
+.cover{
+width:100%;
+height:420px;
+display:flex;
+justify-content:center;
+align-items:flex-end;
+background:white;
+}
+
+.cover img{
+width:50%;
+height:100%;
+object-fit:contain;
+}
+
+
+
+
+/* espace pour descendre le contenu */
+
+
+
+h1{
+margin-top:clamp(100px,12vw,130px);
+
+}
+
+
+.cover-title{
+position:absolute;
+top:80px;          /* position entre les images et la photo */
+left:50%;
+transform:translateX(-50%);
+font-size:28px;
+font-weight:bold;
+text-align:center;
+
+/* couleur or */
+color:#D4AF37;
+
+letter-spacing:1px;
+text-shadow:0 2px 6px rgba(0,0,0,0.4);
+}
+
+.header{
+position:relative;
+width:100%;
+}
+
+
+
+
+/* ================= MOBILE ================= */
+
+@media screen and (max-width:768px){
+
+.cover{
+height:280px;
+}
+
+.profile{
+width:140px;
+height:140px;
+bottom:-70px;
+}
+
+.container{
+margin-top:90px;
+}
+
+
+
+
+}
+
+
+</style>
+
+</head>
+
+<body>
+    <div class="header">
+
+        <!-- <div class="cover-title">
+            Z  Olfazeta  Révèle ta véritable essence
+        </div> -->
+        <div class="cover">
+
+        <img src="images/millesime.png">
+        <img src="images/olfazeta_slide.png">
+
+        </div>
+        <img src="images/Moi.jpg" class="profile"><br><br><br>
+
+</div>
+
+<div class="container" >
+
+<h1>Jeangino NGUAMATEKA</h1>
+
+<p class="description">
+Distributeur indépendant Chogan  
+Parfums & cosmétiques haute qualité
+</p>
+
+<a class="link catalogue" href="https://www.chogangroupspa.com/referral/JEA946909/FR" target="_blank">
+    <span class="icon">
+        <img src="images/fiore-v.png" alt="Catalogue">
+    </span>
+     Inscrivez vous sur ma boutique et laissez moi vous contacter
+</a>
+
+<a class="link catalogue" href="https://drive.google.com/file/d/1LMSh6tLu5xpDWhVFmRXl1Uj5FNfoaM1_/view?usp=drive_link" target="_blank">
+    <span class="icon">
+        <img src="images/parfum 70ml.jpg" alt="Catalogue">
+    </span>
+    Liste Parfums de 70ML
+</a>
+<a class="link catalogue" href="https://drive.google.com/file/d/1rdTurctl-5GDo2CrN96UBYrYKsTmE5Cj/view?usp=drive_link" target="_blank">
+    <span class="icon">
+        <img src="images/parfum de poche.jpg" alt="Catalogue">
+    </span>
+    Liste Parfums de poche
+</a>
+<a class="link catalogue" href="https://drive.google.com/file/d/1B_A7WN269rj6hYNeYpixO6SaH0XiRwe4/view?usp=sharing" target="_blank">
+    <span class="icon">
+        <img src="images/liste produit parfumés.jpg" alt="Catalogue">
+    </span>
+    Liste des produits parfumés
+</a>
+
+<a class="link catalogue" href="https://drive.google.com/file/d/1lWBEkmNOvWw7zxoqUxyjNeWgdYbKp4Dy/view?usp=sharing" target="_blank">
+    <span class="icon">
+        <img src="images/gammes cosmetique.jpg" alt="Catalogue">
+    </span>
+    Nos gammes de cosmetiques
+</a>
+
+<a class="link catalogue" href="https://drive.google.com/file/d/1o8-I3EL7FKXk-PnmAZk7fa7E6xHTSfVo/view?usp=sharing" target="_blank">
+    <span class="icon">
+        <img src="images/diagnostique peau.jpg" alt="Catalogue">
+    </span>
+    Ton diagnostic de peau
+</a>
+
+<a class="link catalogue" href="https://drive.google.com/file/d/1xKselKrgfyuDVTLWWHDY4cNafgakbG6C/view?usp=sharing" target="_blank">
+    <span class="icon">
+        <img src="images/parfum d'ambiance.jpg" alt="Catalogue">
+    </span>
+    Parfum d'Ambiance
+</a>
+
+
+<a class="link catalogue" href="https://drive.google.com/file/d/1jctCLFvA45l80J_AM5y9S35DxGMGOZ7U/view?usp=sharing" target="_blank">
+    <span class="icon">
+        <img src="images/Diffuseur de parfum.webp" alt="Catalogue">
+    </span>
+    Diffuseurs de Parfums d'Ambiance
+</a>
+
+<a class="link catalogue" href="https://drive.google.com/file/d/1-ro0XsD6FGlUkO_orMsUS0mru0fEPxbd/view?usp=sharing" target="_blank">
+    <span class="icon">
+        <img src="images/huiles vegétales.jpg" alt="Catalogue">
+    </span>
+    Les Huiles Végétales et Essentielles
+</a>
+
+
+<a class="link catalogue" href="https://drive.google.com/file/d/1C84PCXHwfXdPDZpViA4WW0QEwYE1ERuu/view?usp=drive_link" target="_blank">
+    <span class="icon">
+        <img src="images/soins hygene.jpg" alt="Catalogue">
+    </span>
+    Soins et Hygène
+</a>
+
+<a class="link catalogue" href="https://drive.google.com/file/d/1qKA9cCAz-zkr57VQabrdZR0YTIAC2zy9/view?usp=sharing" target="_blank">
+    <span class="icon">
+        <img src="images/complément alimentaire.jpg" alt="Catalogue">
+    </span>
+    Complément Alimentaires 
+</a>
+
+<a class="link catalogue" href="https://drive.google.com/file/d/1-zdao4AvNRlikc676-R1DLjlpWTrzt8f/view?usp=sharing" target="_blank">
+    <span class="icon">
+        <img src="images/bijoux.jpg" alt="Catalogue">
+    </span>
+    Catalogue Bijoux
+</a>
+
+
+<a class="link catalogue" href="https://drive.google.com/file/d/1r3tNnhFboPh2Du-ZG7a4mQoJdr5MV3r-/view?usp=drive_link" target="_blank">
+    <span class="icon">
+        <img src="images/produits menagers.jpg" alt="Catalogue">
+    </span>
+    Les produits ménagers
+</a>
+<a class="link catalogue" href="https://drive.google.com/file/d/12H_IT1QiPFOAjaCLsU6jrwsVfLGtdx9s/view?usp=sharing" target="_blank">
+    <span class="icon">
+        <img src="images/lunettes de soleil.jpg" alt="Catalogue">
+    </span>
+    Catalogue lunettes de soleil
+</a>
+
+<!-- <a class="link" href="#">🛍 Voir ma boutique</a>
+
+<a class="link" href="#">📱 Commander sur WhatsApp</a>
+<a class="link" href="#">📸 Instagram</a> -->
+
+
+
+<footer>
+© 2026 Wem Cosmetique
+</footer>
+</div>
+
+
+ <script>
+        // Protection basique (peut être contournée)
+        document.addEventListener('keydown', function(e) {
+            // Désactive F12, Ctrl+Shift+I, Ctrl+U, Ctrl+S
+            if (e.keyCode == 123 || 
+                (e.ctrlKey && e.shiftKey && e.keyCode == 73) || 
+                (e.ctrlKey && e.keyCode == 85) || 
+                (e.ctrlKey && e.keyCode == 83)) {
+                e.preventDefault();
+                alert('Cette action est désactivée pour protéger le contenu.');
+                return false;
+            }
+        });
+
+        // Désactive le clic droit
+        document.addEventListener('contextmenu', function(e) {
+            e.preventDefault();
+            alert('Clic droit désactivé pour protéger le contenu.');
+        });
+
+        // Désactive la sélection de texte
+        document.addEventListener('selectstart', function(e) {
+            e.preventDefault();
+        });
+
+    
+    </script>
+
+
+</body>
+</html>
